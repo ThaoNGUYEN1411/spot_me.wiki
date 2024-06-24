@@ -1,8 +1,8 @@
-A project spot_me
+# A project spot_me
 
 Le projet sport me permet de géolocaliser des événement des bons plans des bonnes Tables pour les partager avec ma communauté. L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable. Cependant elle sera utilisable avec un ordinateur de bureau.
 
-Les utilisateurs fonctionnalité :
+## Les utilisateurs fonctionnalité :
 - Créer un compte utilisateur (visiteur)
 - S'authentifier (Anonyme)
 - Modifier mots de passe (spoter)
@@ -24,5 +24,22 @@ Les utilisateurs fonctionnalité :
 - Benchmark, 
 - Gestion Project
 - A partir le moment ou des fonctionnalité sont détaillées: maquettage, charte graphique (colleurs, iconographie, polices)
+
+## Conception et modélisation de la base de données
+
+### Dictionnaire des données
+
+#### Entité : spot
+
+|Atribut | Type | Longuer/précision | Obligatoire | Exemple |
+|---    |:-:    |:-:    |:-:    |--:    |
+| **Nom** | Texte | 200 | Oui | Bowling des dunes |
+| Description | Text | 2000 | Non | un super bowling en famille |
+|Image | Text | 60 | Non | vuhygyhnj-eeeq-tyta |
+| **Latitude** | Décimal | 9,6 | Oui | 48.862725 |
+| **Longtitude** | Décimal | 9,6 | Oui | 2.287592 |
+
+
+
 
 
