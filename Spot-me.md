@@ -39,7 +39,24 @@ Le projet sport me permet de géolocaliser des événement des bons plans des bo
 | **Latitude** | Décimal | 9,6 | Oui | 48.862725 |
 | **Longtitude** | Décimal | 9,6 | Oui | 2.287592 |
 
+### Modèle Conceptuel des Données (MCD)
+![mcd](https://github.com/ThaoNGUYEN1411/spot_me/assets/124945720/0a14f6c6-cb06-4f7c-b8ed-d5964d9d0108)
 
+### Modèle Logique des Données Relationnel (MLD-R)
+![mld](https://github.com/ThaoNGUYEN1411/spot_me/assets/124945720/d68b3d8e-9476-4dee-9b22-f6ea4437674e)
+
+### Modèle Physique des Données (MPD)
+```
+CREATE TABLE t_spots(
+   spot_name VARCHAR(200),
+   spot_lat DECIMEL(9,6),
+   spot_lng DECIMEL(9,6),
+   spot_desc VARCHAR(2000),
+   spot_img VARCHAR(60),
+   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
+);
+
+```
 
 
 
