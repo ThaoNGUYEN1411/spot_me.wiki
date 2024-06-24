@@ -46,7 +46,7 @@ Le projet sport me permet de géolocaliser des événement des bons plans des bo
 ![mld](https://github.com/ThaoNGUYEN1411/spot_me/assets/124945720/d68b3d8e-9476-4dee-9b22-f6ea4437674e)
 
 ### Modèle Physique des Données (MPD)
-```
+```sql
 CREATE TABLE t_spots(
    spot_name VARCHAR(200),
    spot_lat DECIMEL(9,6),
