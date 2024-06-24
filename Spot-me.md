@@ -3,15 +3,26 @@ A project spot_me
 Le projet sport me permet de géolocaliser des événement des bons plans des bonnes Tables pour les partager avec ma communauté. L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable. Cependant elle sera utilisable avec un ordinateur de bureau.
 
 Les utilisateurs fonctionnalité :
-- Ajouter des spots
-- Modifier des spots
-- Supprimer des spots
-- Creer un compte utilisateur
-- S'authentifier
-- Acceder spots des autre utilisateur
-- Ajouter des spots en favoris
-- Retrouver des spots favoris
+- Créer un compte utilisateur (visiteur)
+- S'authentifier (Anonyme)
+- Modifier mots de passe (spoter)
+- Ajouter des spots (spoter)
+- Modifier des spots (spoter)
+- Supprimer des spots (spoter)
+- Consulter ses proche spot
+- Accéder spots des autre utilisateur (tous le monde)
+- Ajouter des spots en favoris (spoter)
+- Retrouver des spots favoris (spoter)
 
+## Acteurs (rôles)
+- Visiteur: un future utilisateur (prospect) qui n'a pas créer un compte
+- Anonyme: un utilisateur qui enregistrer qui n'est pas encore authentifier 
+- Membre (spoter): un utilisateur qui est authentifier et partager le spot
 
+## Divers
+- Persona: Utilisateur idéal avec son identité, culture, objectif ( entrer dans le site pour faire quoi) et frustrations
+- Benchmark, 
+- Gestion Project
+- A partir le moment ou des fonctionnalité sont détaillées: maquettage, charte graphique (colleurs, iconographie, polices)
 
 
