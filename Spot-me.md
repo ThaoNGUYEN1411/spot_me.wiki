@@ -35,7 +35,7 @@ Le projet sport me permet de géolocaliser des événement des bons plans des bo
 |---    |:-:    |:-:    |:-:    |--:    |
 | **Nom** | Texte | 200 | Oui | Bowling des dunes |
 | Description | Text | 2000 | Non | un super bowling en famille |
-|Image | Text | 60 | Non | vuhygyhnj-eeeq-tyta |
+|Image | Text | 41 | Non | vuhygyhnj-eeeq-tyta |
 | **Latitude** | Décimal | 9,6 | Oui | 48.862725 |
 | **Longtitude** | Décimal | 9,6 | Oui | 2.287592 |
 
@@ -52,7 +52,7 @@ CREATE TABLE t_spots(
    spot_lat DECIMAL(9,6),
    spot_lng DECIMAL(9,6),
    spot_desc VARCHAR(2000),
-   spot_img VARCHAR(60),
+   spot_img VARCHAR(41),
    CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
 );
 ```
@@ -68,7 +68,7 @@ CREATE TABLE t_spots(
    	spot_lat DECIMAL(9,6),
    	spot_lng DECIMAL(9,6),
    	spot_desc VARCHAR(2000),
-   	spot_img VARCHAR(60),
+   	spot_img VARCHAR(41),
    	CONSTRAINT t_spots_pkey PRIMARY KEY(id_spot),
    	CONSTRAINT t_spots_ukey UNIQUE (spot_name, spot_lat, spot_lng)
 );
