@@ -40,10 +40,11 @@ Le projet sport me permet de géolocaliser des événement des bons plans des bo
 | **Longtitude** | Décimal | 9,6 | Oui | 2.287592 |
 
 ### Modèle Conceptuel des Données (MCD)
-![mcd](https://github.com/ThaoNGUYEN1411/spot_me/assets/124945720/0a14f6c6-cb06-4f7c-b8ed-d5964d9d0108)
+![Capture d'écran 2024-07-25 142145](https://github.com/user-attachments/assets/9f35918d-9a34-4dfc-a712-3612ffcb15e8)
 
 ### Modèle Logique des Données Relationnel (MLD-R)
-![mld](https://github.com/ThaoNGUYEN1411/spot_me/assets/124945720/d68b3d8e-9476-4dee-9b22-f6ea4437674e)
+![image](https://github.com/user-attachments/assets/6f74ca88-f1ce-44a1-a1c6-764c1b622e4d)
+
 
 ### Modèle Physique des Données (MPD)
 ```sql
